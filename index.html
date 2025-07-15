@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Informatika SMA - Revolusi Digital</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>INFORMATIKA SMA SWASTA PEMBDA 1 GUNGSITOLI</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#beranda" class="nav-link">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#materi" class="nav-link">Materi</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#kuis" class="nav-link">Kuis</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#game" class="nav-link">Game</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Selamat Datang di Dunia Informatika</h1>
+                <p class="hero-subtitle">Pelajari teknologi masa depan dengan cara yang menyenangkan dan interaktif</p>
+                <div class="hero-buttons">
+                    <a href="#materi" class="btn btn-primary">Mulai Belajar</a>
+                    <a href="#kuis" class="btn btn-secondary">Coba Kuis</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-icons">
+                    <i class="fas fa-robot"></i>
+                    <i class="fas fa-cloud"></i>
+                    <i class="fas fa-microchip"></i>
+                    <i class="fas fa-network-wired"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topics Overview -->
+    <section class="topics-overview">
+        <div class="container">
+            <h2 class="section-title">Topik Pembelajaran</h2>
+            <div class="topics-grid">
+                <div class="topic-card" data-topic="revolusi-industri">
+                    <div class="topic-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Revolusi Industri 4.0</h3>
+                    <p>Memahami transformasi digital yang mengubah dunia industri</p>
+                </div>
+                <div class="topic-card" data-topic="iot">
+                    <div class="topic-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Internet of Things</h3>
+                    <p>Jaringan perangkat yang saling terhubung dan berkomunikasi</p>
+                </div>
+                <div class="topic-card" data-topic="big-data">
+                    <div class="topic-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Big Data</h3>
+                    <p>Analisis data dalam skala besar untuk pengambilan keputusan</p>
+                </div>
+                <div class="topic-card" data-topic="ai">
+                    <div class="topic-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Kecerdasan buatan yang meniru kemampuan manusia</p>
+                </div>
+                <div class="topic-card" data-topic="cloud">
+                    <div class="topic-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Computing</h3>
+                    <p>Layanan komputasi melalui internet yang fleksibel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Materials -->
+    <section id="materi" class="materials">
+        <div class="container">
+            <h2 class="section-title">Materi Pembelajaran</h2>
+            
+            <!-- Revolusi Industri 4.0 -->
+            <div class="material-section" id="revolusi-industri">
+                <div class="material-header">
+                    <h3><i class="fas fa-industry"></i> Revolusi Industri 4.0</h3>
+                    <button class="toggle-btn" onclick="toggleMaterial('revolusi-industri')">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="material-content">
+                    <div class="material-text">
+                        <h4>Apa itu Revolusi Industri 4.0?</h4>
+                        <p>Revolusi Industri 4.0 adalah era digital yang mengintegrasikan teknologi cyber-physical, Internet of Things, dan sistem komputasi untuk mengotomatisasi dan mengoptimalkan proses industri.</p>
+                        
+                        <h4>Karakteristik Utama:</h4>
+                        <ul>
+                            <li><strong>Interoperabilitas:</strong> Perangkat dapat berkomunikasi satu sama lain</li>
+                            <li><strong>Transparansi Informasi:</strong> Data real-time dari semua proses</li>
+                            <li><strong>Bantuan Teknis:</strong> Sistem membantu manusia dalam pengambilan keputusan</li>
+                            <li><strong>Desentralisasi:</strong> Sistem dapat mengambil keputusan sendiri</li>
+                        </ul>
+                        
+                        <h4>Teknologi Pendukung:</h4>
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <i class="fas fa-robot"></i>
+                                <span>Robotika</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-vr-cardboard"></i>
+                                <span>Augmented Reality</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-print"></i>
+                                <span>3D Printing</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Cybersecurity</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="material-visual">
+                        <div class="visual-container">
+                            <div class="industry-timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Industri 1.0</h5>
+                                        <p>Mesin Uap (1784)</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Industri 2.0</h5>
+                                        <p>Listrik & Produksi Massal (1870)</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Industri 3.0</h5>
+                                        <p>Komputer & Otomasi (1969)</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item active">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Industri 4.0</h5>
+                                        <p>Digital & IoT (Sekarang)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Internet of Things -->
+            <div class="material-section" id="iot">
+                <div class="material-header">
+                    <h3><i class="fas fa-wifi"></i> Internet of Things (IoT)</h3>
+                    <button class="toggle-btn" onclick="toggleMaterial('iot')">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="material-content">
+                    <div class="material-text">
+                        <h4>Pengertian IoT</h4>
+                        <p>Internet of Things adalah jaringan perangkat fisik yang dilengkapi dengan sensor, software, dan teknologi lainnya untuk berkomunikasi dan bertukar data dengan perangkat lain melalui internet.</p>
+                        
+                        <h4>Komponen IoT:</h4>
+                        <ul>
+                            <li><strong>Sensors:</strong> Mengumpulkan data dari lingkungan</li>
+                            <li><strong>Connectivity:</strong> Menghubungkan perangkat ke internet</li>
+                            <li><strong>Data Processing:</strong> Memproses data yang dikumpulkan</li>
+                            <li><strong>User Interface:</strong> Antarmuka untuk pengguna</li>
+                        </ul>
+                        
+                        <h4>Aplikasi IoT dalam Kehidupan Sehari-hari:</h4>
+                        <div class="iot-examples">
+                            <div class="example-item">
+                                <i class="fas fa-home"></i>
+                                <span>Smart Home</span>
+                            </div>
+                            <div class="example-item">
+                                <i class="fas fa-car"></i>
+                                <span>Smart Car</span>
+                            </div>
+                            <div class="example-item">
+                                <i class="fas fa-heartbeat"></i>
+                                <span>Smart Healthcare</span>
+                            </div>
+                            <div class="example-item">
+                                <i class="fas fa-leaf"></i>
+                                <span>Smart Agriculture</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="material-visual">
+                        <div class="iot-network">
+                            <div class="central-hub">
+                                <i class="fas fa-wifi"></i>
+                                <span>IoT Hub</span>
+                            </div>
+                            <div class="device device-1">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>Sensor Suhu</span>
+                            </div>
+                            <div class="device device-2">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Smart Light</span>
+                            </div>
+                            <div class="device device-3">
+                                <i class="fas fa-door-open"></i>
+                                <span>Smart Lock</span>
+                            </div>
+                            <div class="device device-4">
+                                <i class="fas fa-camera"></i>
+                                <span>Smart Camera</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Big Data -->
+            <div class="material-section" id="big-data">
+                <div class="material-header">
+                    <h3><i class="fas fa-database"></i> Big Data</h3>
+                    <button class="toggle-btn" onclick="toggleMaterial('big-data')">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="material-content">
+                    <div class="material-text">
+                        <h4>Apa itu Big Data?</h4>
+                        <p>Big Data adalah kumpulan data yang sangat besar, kompleks, dan beragam yang memerlukan teknologi khusus untuk mengumpulkan, menyimpan, menganalisis, dan memvisualisasikan data tersebut.</p>
+                        
+                        <h4>5V Big Data:</h4>
+                        <div class="big-data-vs">
+                            <div class="v-item">
+                                <h5>Volume</h5>
+                                <p>Jumlah data yang sangat besar</p>
+                            </div>
+                            <div class="v-item">
+                                <h5>Velocity</h5>
+                                <p>Kecepatan data yang dihasilkan</p>
+                            </div>
+                            <div class="v-item">
+                                <h5>Variety</h5>
+                                <p>Keragaman jenis data</p>
+                            </div>
+                            <div class="v-item">
+                                <h5>Veracity</h5>
+                                <p>Kebenaran dan kualitas data</p>
+                            </div>
+                            <div class="v-item">
+                                <h5>Value</h5>
+                                <p>Nilai yang dapat diambil dari data</p>
+                            </div>
+                        </div>
+                        
+                        <h4>Contoh Sumber Big Data:</h4>
+                        <ul>
+                            <li>Media sosial (Facebook, Twitter, Instagram)</li>
+                            <li>Sensor IoT</li>
+                            <li>Transaksi online</li>
+                            <li>Log sistem</li>
+                            <li>Data kesehatan</li>
+                        </ul>
+                    </div>
+                    <div class="material-visual">
+                        <div class="data-flow">
+                            <div class="data-source">
+                                <i class="fas fa-users"></i>
+                                <span>Data Sources</span>
+                            </div>
+                            <div class="data-process">
+                                <i class="fas fa-cogs"></i>
+                                <span>Processing</span>
+                            </div>
+                            <div class="data-analysis">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Analysis</span>
+                            </div>
+                            <div class="data-insight">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Insights</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artificial Intelligence -->
+            <div class="material-section" id="ai">
+                <div class="material-header">
+                    <h3><i class="fas fa-brain"></i> Artificial Intelligence (AI)</h3>
+                    <button class="toggle-btn" onclick="toggleMaterial('ai')">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="material-content">
+                    <div class="material-text">
+                        <h4>Pengertian AI</h4>
+                        <p>Artificial Intelligence adalah simulasi kecerdasan manusia dalam mesin yang diprogram untuk berpikir dan belajar seperti manusia. AI dapat melakukan tugas-tugas yang biasanya memerlukan kecerdasan manusia.</p>
+                        
+                        <h4>Jenis-jenis AI:</h4>
+                        <div class="ai-types">
+                            <div class="ai-type">
+                                <h5>Narrow AI</h5>
+                                <p>AI yang dirancang untuk tugas spesifik (contoh: Siri, Alexa)</p>
+                            </div>
+                            <div class="ai-type">
+                                <h5>General AI</h5>
+                                <p>AI yang dapat melakukan berbagai tugas seperti manusia</p>
+                            </div>
+                            <div class="ai-type">
+                                <h5>Super AI</h5>
+                                <p>AI yang melebihi kecerdasan manusia (masih teori)</p>
+                            </div>
+                        </div>
+                        
+                        <h4>Teknologi AI:</h4>
+                        <ul>
+                            <li><strong>Machine Learning:</strong> Sistem belajar dari data</li>
+                            <li><strong>Deep Learning:</strong> Jaringan saraf tiruan yang kompleks</li>
+                            <li><strong>Natural Language Processing:</strong> Pemrosesan bahasa alami</li>
+                            <li><strong>Computer Vision:</strong> Pengenalan gambar dan video</li>
+                        </ul>
+                    </div>
+                    <div class="material-visual">
+                        <div class="ai-brain">
+                            <div class="neuron-layer">
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                            </div>
+                            <div class="neuron-layer">
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                            </div>
+                            <div class="neuron-layer">
+                                <div class="neuron"></div>
+                                <div class="neuron"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cloud Computing -->
+            <div class="material-section" id="cloud">
+                <div class="material-header">
+                    <h3><i class="fas fa-cloud"></i> Cloud Computing</h3>
+                    <button class="toggle-btn" onclick="toggleMaterial('cloud')">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+                <div class="material-content">
+                    <div class="material-text">
+                        <h4>Apa itu Cloud Computing?</h4>
+                        <p>Cloud Computing adalah penyediaan layanan komputasi (server, storage, database, networking, software) melalui internet yang memungkinkan pengguna mengakses sumber daya sesuai kebutuhan.</p>
+                        
+                        <h4>Model Layanan Cloud:</h4>
+                        <div class="cloud-models">
+                            <div class="cloud-model">
+                                <h5>IaaS (Infrastructure as a Service)</h5>
+                                <p>Layanan infrastruktur dasar (server, storage, networking)</p>
+                                <span class="example">Contoh: AWS EC2, Google Compute Engine</span>
+                            </div>
+                            <div class="cloud-model">
+                                <h5>PaaS (Platform as a Service)</h5>
+                                <p>Platform untuk mengembangkan dan menjalankan aplikasi</p>
+                                <span class="example">Contoh: Heroku, Google App Engine</span>
+                            </div>
+                            <div class="cloud-model">
+                                <h5>SaaS (Software as a Service)</h5>
+                                <p>Aplikasi siap pakai melalui internet</p>
+                                <span class="example">Contoh: Gmail, Netflix, Dropbox</span>
+                            </div>
+                        </div>
+                        
+                        <h4>Keuntungan Cloud Computing:</h4>
+                        <ul>
+                            <li>Skalabilitas yang fleksibel</li>
+                            <li>Biaya yang lebih rendah</li>
+                            <li>Akses dari mana saja</li>
+                            <li>Backup dan recovery otomatis</li>
+                            <li>Keamanan yang terjamin</li>
+                        </ul>
+                    </div>
+                    <div class="material-visual">
+                        <div class="cloud-layers">
+                            <div class="layer saas">
+                                <i class="fas fa-desktop"></i>
+                                <span>SaaS</span>
+                            </div>
+                            <div class="layer paas">
+                                <i class="fas fa-cogs"></i>
+                                <span>PaaS</span>
+                            </div>
+                            <div class="layer iaas">
+                                <i class="fas fa-server"></i>
+                                <span>IaaS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="kuis" class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">Kuis Interaktif</h2>
+            <p class="section-subtitle">Uji pemahamanmu dengan kuis berikut!</p>
+            
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h3 id="quiz-title">Pilih Topik Kuis</h3>
+                    <div class="quiz-progress">
+                        <span id="current-question">0</span> / <span id="total-questions">0</span>
+                    </div>
+                </div>
+                
+                <div class="quiz-topic-selector">
+                    <button class="topic-btn" data-topic="revolusi-industri">
+                        <i class="fas fa-industry"></i>
+                        Revolusi Industri 4.0
+                    </button>
+                    <button class="topic-btn" data-topic="iot">
+                        <i class="fas fa-wifi"></i>
+                        Internet of Things
+                    </button>
+                    <button class="topic-btn" data-topic="big-data">
+                        <i class="fas fa-database"></i>
+                        Big Data
+                    </button>
+                    <button class="topic-btn" data-topic="ai">
+                        <i class="fas fa-brain"></i>
+                        Artificial Intelligence
+                    </button>
+                    <button class="topic-btn" data-topic="cloud">
+                        <i class="fas fa-cloud"></i>
+                        Cloud Computing
+                    </button>
+                </div>
+                
+                <div class="quiz-content" id="quiz-content">
+                    <div class="question-container" id="question-container">
+                        <p class="question-text" id="question-text">Pilih topik kuis di atas untuk memulai!</p>
+                        <div class="options-container" id="options-container">
+                            <!-- Options will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-controls">
+                        <button class="btn btn-secondary" id="prev-btn" disabled>Sebelumnya</button>
+                        <button class="btn btn-primary" id="next-btn">Selanjutnya</button>
+                        <button class="btn btn-success" id="submit-btn" style="display: none;">Selesai</button>
+                    </div>
+                </div>
+                
+                <div class="quiz-results" id="quiz-results" style="display: none;">
+                    <h3>Hasil Kuis</h3>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="score-percentage">0%</span>
+                        </div>
+                        <p>Skor: <span id="score-text">0</span> dari <span id="total-score">0</span></p>
+                    </div>
+                    <div class="result-message" id="result-message">
+                        <!-- Result message will be populated by JavaScript -->
+                    </div>
+                    <button class="btn btn-primary" id="retry-btn">Coba Lagi</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Section -->
+    <section id="game" class="game-section">
+        <div class="container">
+            <h2 class="section-title">Game Edukatif</h2>
+            <p class="section-subtitle">Belajar sambil bermain dengan game interaktif!</p>
+            
+            <div class="games-grid">
+                <div class="game-card" id="memory-game">
+                    <div class="game-header">
+                        <h3><i class="fas fa-brain"></i> Memory Game</h3>
+                        <p>Uji ingatanmu dengan mencocokkan kartu teknologi</p>
+                    </div>
+                    <div class="game-content">
+                        <div class="game-board" id="memory-board">
+                            <!-- Memory game cards will be generated by JavaScript -->
+                        </div>
+                        <div class="game-info">
+                            <div class="score">Skor: <span id="memory-score">0</span></div>
+                            <div class="moves">Langkah: <span id="memory-moves">0</span></div>
+                            <div class="timer">Waktu: <span id="memory-timer">00:00</span></div>
+                        </div>
+                        <button class="btn btn-primary" id="start-memory">Mulai Game</button>
+                    </div>
+                </div>
+                
+                <div class="game-card" id="quiz-game">
+                    <div class="game-header">
+                        <h3><i class="fas fa-question-circle"></i> Speed Quiz</h3>
+                        <p>Jawab pertanyaan secepat mungkin!</p>
+                    </div>
+                    <div class="game-content">
+                        <div class="speed-quiz" id="speed-quiz">
+                            <div class="question-display">
+                                <p id="speed-question">Tekan Start untuk mulai!</p>
+                            </div>
+                            <div class="answer-buttons">
+                                <button class="answer-btn" data-answer="A">A</button>
+                                <button class="answer-btn" data-answer="B">B</button>
+                                <button class="answer-btn" data-answer="C">C</button>
+                                <button class="answer-btn" data-answer="D">D</button>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="score">Skor: <span id="speed-score">0</span></div>
+                            <div class="time-left">Waktu: <span id="time-left">30</span>s</div>
+                        </div>
+                        <button class="btn btn-primary" id="start-speed">Mulai Game</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Belajar Informatika SMA</h4>
+                    <p>Platform pembelajaran interaktif untuk memahami teknologi masa depan</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Topik Pembelajaran</h4>
+                    <ul>
+                        <li>Revolusi Industri 4.0</li>
+                        <li>Internet of Things</li>
+                        <li>Big Data</li>
+                        <li>Artificial Intelligence</li>
+                        <li>Cloud Computing</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Fitur</h4>
+                    <ul>
+                        <li>Materi Pembelajaran</li>
+                        <li>Kuis Interaktif</li>
+                        <li>Game Edukatif</li>
+                        <li>Desain Responsif</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Belajar Informatika SMASP1. Dibuat dengan ❤️ oleh <span class="author">@gitazebua</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

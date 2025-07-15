@@ -1,0 +1,43 @@
+{
+  "name": "website-pembelajaran-informatika-sma",
+  "version": "1.0.0",
+  "description": "Website pembelajaran interaktif untuk mata pelajaran informatika tingkat SMA",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "informatika",
+    "pendidikan",
+    "interaktif",
+    "website",
+    "sma",
+    "teknologi",
+    "iot",
+    "ai",
+    "big-data",
+    "cloud-computing"
+  ],
+  "author": "@gitazebua",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitazebua/website-pembelajaran-informatika-sma.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gitazebua/website-pembelajaran-informatika-sma/issues"
+  },
+  "homepage": "https://github.com/gitazebua/website-pembelajaran-informatika-sma#readme",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
